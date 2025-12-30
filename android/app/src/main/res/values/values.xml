@@ -1,0 +1,8 @@
+<resources>
+    <string name="google_app_id">YOUR_APP_ID_HERE</string>
+    <string name="google_api_key">YOUR_API_KEY_HERE</string>
+    <string name="firebase_database_url">YOUR_DATABASE_URL_HERE</string>
+    <string name="gcm_defaultSenderId">YOUR_SENDER_ID_HERE</string>
+    <string name="project_id">YOUR_PROJECT_ID_HERE</string>
+    <string name="storage_bucket">YOUR_STORAGE_BUCKET_HERE</string>
+</resources>
